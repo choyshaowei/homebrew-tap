@@ -1,6 +1,6 @@
 cask "vela" do
-  version "1.0.1"
-  sha256 "3668281c84ccee5effd33202f4096f222a11aa04677ba3e1440e69324b580eec"
+  version "1.0.2"
+  sha256 "3157017ec180560b7689920dd53e4a5bf49034022a8bf757186d5853cd2a68ef"
 
   url "https://github.com/choyshaowei/vela/releases/download/v#{version}/Vela-#{version}.zip"
   name "Vela"
